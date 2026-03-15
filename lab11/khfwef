@@ -1,0 +1,9 @@
+
+
+[sylvesterezeh@loki lab10]$ gcc assignment44.c -o assignment44
+[sylvesterezeh@loki lab10]$ ./assignment44 request.bin LEFT
+Total requests: ...
+Initial Head: ...
+Direction of Head: ...
+<All algorithms, full output, total head movement>
+[sylvesterezeh@loki lab10]$

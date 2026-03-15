@@ -1,0 +1,23 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f8f8f8;
+  padding: 20px;
+}
+
+h1 {
+  color: #222;
+  margin-bottom: 15px;
+}
+
+li {
+  margin: 5px 0;
+  list-style-type: square;
+}
+
+.red {
+  color: crimson; /* Names containing 'h' */
+}
+
+.blue {
+  color: royalblue; /* Names without 'h' */
+}
